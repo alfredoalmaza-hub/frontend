@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep: #2c1278;
+  --amber: #f5aa2b;
+}
+
+body {
+  min-height: 100vh;
+  /* color: white; */
+  /* background: linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(44, 18, 120, 0.86)); */
+}
+
+.ambient-blur {
+  backdrop-filter: blur(6px);
+}
+
+.text-amber {
+  color: var(--amber);
+}
+.bg-amber {
+  background: var(--amber);
+}
+
+
+
